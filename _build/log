@@ -1,0 +1,6 @@
+# dune init project --kind executable sat
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /Users/hsuzanne/.cache/dune/db
+# Workspace root: /Users/hsuzanne/sat
+# Auto-detected concurrency: 8
